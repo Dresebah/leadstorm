@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solicitar Orçamento – LeadStorm</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/orcamento.css">
+</head>
+<body class="orc-body">
+
+<!-- HEADER SIMPLES -->
+<header class="orc-header">
+  <div class="container">
+    <div class="orc-header-inner">
+      <a href="index.html" onclick="if(document.referrer)history.back();return !document.referrer;" class="logo-wrap">
+        <img src="img/logo.jpg" alt="LeadStorm Agência Digital">
+      </a>
+      <a href="index.html" onclick="if(document.referrer)history.back();return !document.referrer;" class="btn-voltar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        Voltar ao site
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO ORCAMENTO -->
+<section class="orc-hero">
+  <div class="orc-hero-bg"></div>
+  <div class="container">
+    <div class="orc-hero-content">
+      <div class="section-badge" style="justify-content:center">🚀 Proposta Personalizada</div>
+      <h1 class="orc-title">Solicite seu <span>Orçamento</span></h1>
+      <p class="orc-sub">Preencha o formulário abaixo e nossa equipe entra em contato em até <strong>24 horas</strong> com uma proposta personalizada para o seu negócio.</p>
+      <div class="orc-trust">
+        <div class="orc-trust-item"><span class="orc-trust-icon">✅</span> Sem compromisso</div>
+        <div class="orc-trust-item"><span class="orc-trust-icon">⚡</span> Resposta em 24h</div>
+        <div class="orc-trust-item"><span class="orc-trust-icon">🎯</span> Proposta 100% personalizada</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO -->
+<section class="orc-form-section">
+  <div class="container">
+    <div class="orc-grid">
+
+      <!-- INFO LATERAL -->
+      <div class="orc-info">
+        <div class="orc-info-card">
+          <div class="orc-info-icon">📞</div>
+          <div>
+            <div class="orc-info-title">Prefere ligar?</div>
+            <div class="orc-info-val">(51) 9 9999-9999</div>
+          </div>
+        </div>
+        <div class="orc-info-card">
+          <div class="orc-info-icon">💬</div>
+          <div>
+            <div class="orc-info-title">WhatsApp</div>
+            <div class="orc-info-val">(51) 9 9999-9999</div>
+          </div>
+        </div>
+        <div class="orc-info-card">
+          <div class="orc-info-icon">📧</div>
+          <div>
+            <div class="orc-info-title">E-mail</div>
+            <div class="orc-info-val">contato@leadstorm.com.br</div>
+          </div>
+        </div>
+
+        <!-- Depoimento lateral -->
+        <div class="orc-depo">
+          <div class="orc-depo-stars">★★★★★</div>
+          <p class="orc-depo-text">"A LeadStorm entregou resultados além das expectativas. Em 60 dias nosso CAC caiu 50% e as vendas dobraram."</p>
+          <div class="orc-depo-author">
+            <div class="dep-avatar av1" style="width:40px;height:40px;font-size:14px">RP</div>
+            <div>
+              <div style="font-family:Montserrat,sans-serif;font-size:13px;font-weight:700;color:var(--azul-escuro)">Ricardo Pinto</div>
+              <div style="font-size:12px;color:var(--cinza-texto)">CEO – FinTech Capital</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULÁRIO PRINCIPAL -->
+      <div class="orc-form-wrap">
+        <div class="orc-form-header">
+          <h2 class="orc-form-title">Conte-nos sobre seu projeto</h2>
+          <p class="orc-form-sub">Quanto mais detalhes você fornecer, mais precisa será nossa proposta.</p>
+        </div>
+
+        <form id="orcForm" novalidate onsubmit="return false;">
+
+          <!-- Dados pessoais -->
+          <div class="orc-step-label">👤 Seus dados</div>
+          <div class="form-row">
+            <div class="field">
+              <label for="oNome">Nome completo *</label>
+              <input type="text" id="oNome" placeholder="Seu nome completo">
+              <span class="field-error">Preencha seu nome</span>
+            </div>
+            <div class="field">
+              <label for="oCargo">Cargo / Função</label>
+              <input type="text" id="oCargo" placeholder="Ex: CEO, Diretor de Marketing">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="oEmail">E-mail *</label>
+              <input type="email" id="oEmail" placeholder="seu@email.com">
+              <span class="field-error">Informe um e-mail válido</span>
+            </div>
+            <div class="field">
+              <label for="oTel">WhatsApp / Telefone *</label>
+              <input type="tel" id="oTel" placeholder="(00) 00000-0000">
+              <span class="field-error">Informe seu telefone</span>
+            </div>
+          </div>
+
+          <!-- Dados da empresa -->
+          <div class="orc-step-label" style="margin-top:8px">🏢 Sua empresa</div>
+          <div class="form-row">
+            <div class="field">
+              <label for="oEmpresa">Nome da empresa *</label>
+              <input type="text" id="oEmpresa" placeholder="Nome da sua empresa">
+              <span class="field-error">Preencha o nome da empresa</span>
+            </div>
+            <div class="field">
+              <label for="oSegmento">Segmento / Nicho</label>
+              <input type="text" id="oSegmento" placeholder="Ex: Saúde, Educação, E-commerce">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="oSite">Site da empresa</label>
+              <input type="text" id="oSite" placeholder="www.suaempresa.com.br">
+            </div>
+            <div class="field">
+              <label for="oOrcamento">Investimento mensal</label>
+              <select id="oOrcamento">
+                <option value="" disabled selected>Selecione uma faixa</option>
+                <option>Até R$ 2.000</option>
+                <option>R$ 2.000 – R$ 5.000</option>
+                <option>R$ 5.000 – R$ 10.000</option>
+                <option>R$ 10.000 – R$ 20.000</option>
+                <option>Acima de R$ 20.000</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Serviços -->
+          <div class="orc-step-label" style="margin-top:8px">⚡ Serviços de interesse</div>
+          <div class="orc-checkboxes">
+            <label class="orc-check">
+              <input type="checkbox" value="landing"> <span>Criação de Landing Pages</span>
+            </label>
+            <label class="orc-check">
+              <input type="checkbox" value="copy"> <span>Copywriting Persuasivo</span>
+            </label>
+            <label class="orc-check">
+              <input type="checkbox" value="crm"> <span>Integração com CRM</span>
+            </label>
+            <label class="orc-check">
+              <input type="checkbox" value="otimizacao"> <span>Otimização de Conversão</span>
+            </label>
+            <label class="orc-check">
+              <input type="checkbox" value="trafego"> <span>Gestão de Tráfego Pago</span>
+            </label>
+            <label class="orc-check">
+              <input type="checkbox" value="email"> <span>E-mail Marketing</span>
+            </label>
+          </div>
+
+          <!-- Mensagem -->
+          <div class="orc-step-label" style="margin-top:8px">💬 Seu desafio</div>
+          <div class="field">
+            <label for="oMsg">Descreva seu principal desafio ou objetivo *</label>
+            <textarea id="oMsg" rows="5" placeholder="Ex: Preciso aumentar minha geração de leads qualificados, atualmente converto apenas 1% dos visitantes..."></textarea>
+            <span class="field-error">Descreva seu objetivo</span>
+          </div>
+
+          <!-- Como conheceu -->
+          <div class="field">
+            <label for="oComo">Como nos conheceu?</label>
+            <select id="oComo">
+              <option value="" disabled selected>Selecione uma opção</option>
+              <option>Google / Pesquisa</option>
+              <option>Instagram</option>
+              <option>LinkedIn</option>
+              <option>Indicação de um amigo</option>
+              <option>YouTube</option>
+              <option>Outro</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn-enviar orc-btn-enviar" id="orcBtnEnviar">
+            Enviar Proposta
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+
+          <p class="orc-disclaimer">🔒 Seus dados estão seguros. Não compartilhamos com terceiros.</p>
+
+        </form>
+      </div><!-- /orc-form-wrap -->
+
+    </div><!-- /orc-grid -->
+  </div>
+</section>
+
+
+<!-- MODAL SUCESSO -->
+<div class="modal-overlay" id="orcModal">
+  <div class="modal-box">
+    <div class="modal-tag">✅ Proposta Enviada!</div>
+    <div class="modal-check">
+      <svg viewBox="0 0 36 36" fill="none">
+        <path d="M8 18l7 7 13-13" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="modal-title">Recebemos sua proposta!</div>
+    <p class="modal-msg">
+      Olá, <strong id="orcModalNome">amigo(a)</strong>! 🎉<br>
+      Nossa equipe vai analisar seu projeto e entrar em contato em até <strong>24 horas</strong> com uma proposta personalizada.
+    </p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <button class="modal-close" id="orcModalClose">Perfeito, obrigado! 👍</button>
+      <a href="index.html" onclick="if(document.referrer)history.back();return !document.referrer;" class="btn-secondary" style="text-decoration:none">Voltar ao site</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/orcamento.js"></script>
+</body>
+</html>
