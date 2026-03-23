@@ -70,28 +70,63 @@
           <div class="stat-lbl">ROI Médio Gerado</div>
         </div>
       </div>
+      <!-- CLIENTES (visível na coluna esquerda em mobile) -->
+      <div class="hero-clientes">
+        <span class="hero-clientes-label">Empresas que confiam em nós:</span>
+        <div class="hero-clientes-logos">
+          <span>Senac</span><span>CVC</span><span>Rissul</span><span>Unimed</span><span>Renner</span>
+        </div>
+      </div>
     </div>
 
     <div class="hero-visual">
-      <div class="hero-card">
-        <div class="hero-card-header">
-          <span class="hero-card-title">Performance</span>
-          <span class="live-badge">● Ao Vivo</span>
+      <!-- Card principal dashboard -->
+      <div class="hero-dash-wrap">
+        <div class="hero-card hero-card-main">
+          <div class="hero-card-header">
+            <span class="hero-card-title">Performance em Tempo Real</span>
+            <span class="live-badge">● Ao Vivo</span>
+          </div>
+          <div class="hero-metric">+284%</div>
+          <div class="hero-metric-sub">Crescimento de leads este mês</div>
+          <div class="chart-bars">
+            <div class="bar"><div class="bar-fill"></div></div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <div class="bar"><div class="bar-fill"></div></div>
+          </div>
+          <div class="card-row"><span class="k">Visitantes únicos</span><span class="v up">↑ 12.8k</span></div>
+          <div class="card-row"><span class="k">Taxa de conversão</span><span class="v up">↑ 8.4%</span></div>
+          <div class="card-row"><span class="k">Custo por lead</span><span class="v up">↓ R$ 4,20</span></div>
         </div>
-        <div class="hero-metric">+284%</div>
-        <div class="hero-metric-sub">Crescimento de leads este mês</div>
-        <div class="chart-bars">
-          <div class="bar"><div class="bar-fill"></div></div>
-          <div class="bar"><div class="bar-fill"></div></div>
-          <div class="bar"><div class="bar-fill"></div></div>
-          <div class="bar"><div class="bar-fill"></div></div>
-          <div class="bar"><div class="bar-fill"></div></div>
+
+        <!-- Mini cards de métricas -->
+        <div class="hero-mini-cards">
+          <div class="hero-mini-card">
+            <div class="mini-icon">🎯</div>
+            <div class="mini-val">8.4%</div>
+            <div class="mini-lbl">Taxa de Conversão</div>
+          </div>
+          <div class="hero-mini-card">
+            <div class="mini-icon">⚡</div>
+            <div class="mini-val">127</div>
+            <div class="mini-lbl">Leads Hoje</div>
+          </div>
+          <div class="hero-mini-card">
+            <div class="mini-icon">💰</div>
+            <div class="mini-val">5x</div>
+            <div class="mini-lbl">ROI Médio</div>
+          </div>
+          <div class="hero-mini-card">
+            <div class="mini-icon">📈</div>
+            <div class="mini-val">340+</div>
+            <div class="mini-lbl">Projetos</div>
+          </div>
         </div>
-        <div class="card-row"><span class="k">Visitantes únicos</span><span class="v up">↑ 12.8k</span></div>
-        <div class="card-row"><span class="k">Taxa de conversão</span><span class="v up">↑ 8.4%</span></div>
-        <div class="card-row"><span class="k">Custo por lead</span><span class="v up">↓ R$ 4,20</span></div>
-        <div class="float-badge top">⚡ +127 leads hoje</div>
-        <div class="float-badge bottom">🎯 ROI 5x</div>
+
+        <!-- Notificação flutuante -->
+        <div class="float-badge top">🔥 +23 leads nas últimas 2h</div>
       </div>
     </div>
 
@@ -216,7 +251,7 @@
     <div class="portfolio-head reveal">
       <div class="section-badge">Cases de Sucesso</div>
       <h2 class="section-title">Empresas que <span>transformamos</span></h2>
-      <p class="section-sub">Marcas reconhecidas que confiaram na LeadStorm para crescer digitalmente e gerar mais resultados.</p>
+      <p class="section-sub">Marcas reconhecidas que confiaram na LeadStorm para crescer digitalmente e gerar resultados reais.</p>
     </div>
 
     <div class="port-filters reveal">
@@ -230,20 +265,16 @@
     <div class="portfolio-grid">
 
       <!-- SENAC -->
-      <div class="port-card p1 reveal" data-cat="landing">
+      <div class="port-card reveal" data-cat="landing">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#003366,#0055a5)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:70%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:50%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#ffffff,#f0f4ff)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="Senac" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">Landing Page</span><span class="port-tag">Educação</span></div>
             <div class="port-name">Senac</div>
-            <div class="port-desc">Landing pages de captação para cursos profissionalizantes. <strong>+420% em matrículas</strong> no primeiro mês.</div>
+            <div class="port-desc">Landing pages para captação de alunos em cursos profissionalizantes. <strong>+420% em matrículas</strong>.</div>
             <div class="port-metrics">
               <div class="port-metric"><span class="pm-val">420%</span><span class="pm-lbl">↑ Matrículas</span></div>
               <div class="port-metric"><span class="pm-val">R$3,80</span><span class="pm-lbl">CPL</span></div>
@@ -253,15 +284,11 @@
       </div>
 
       <!-- CVC -->
-      <div class="port-card p2 reveal" data-cat="funil">
+      <div class="port-card reveal" data-cat="funil">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#c8000a,#8b0000)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:60%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:55%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#cc0a0a,#8b0000)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="CVC Corp" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">Funil de Vendas</span><span class="port-tag">Turismo</span></div>
@@ -276,20 +303,16 @@
       </div>
 
       <!-- RISSUL -->
-      <div class="port-card p3 reveal" data-cat="performance">
+      <div class="port-card reveal" data-cat="performance">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#e67e00,#b85e00)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:75%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:45%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#e06800,#b85000)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="Rissul Supermercados" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">Performance</span><span class="port-tag">Varejo</span></div>
             <div class="port-name">Rissul</div>
-            <div class="port-desc">Campanhas de tráfego pago e landing pages para promoções semanais. <strong>-52% no CPA</strong> e aumento de 280% em acessos.</div>
+            <div class="port-desc">Campanhas de tráfego pago para promoções semanais. <strong>-52% no CPA</strong> e +280% em acessos.</div>
             <div class="port-metrics">
               <div class="port-metric"><span class="pm-val">-52%</span><span class="pm-lbl">CPA</span></div>
               <div class="port-metric"><span class="pm-val">280%</span><span class="pm-lbl">↑ Acessos</span></div>
@@ -299,20 +322,16 @@
       </div>
 
       <!-- UNIMED -->
-      <div class="port-card p4 reveal" data-cat="crm">
+      <div class="port-card reveal" data-cat="crm">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#007a3d,#005a2b)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:65%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:50%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#007a3d,#004d26)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="Unimed" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">CRM & Automação</span><span class="port-tag">Saúde</span></div>
             <div class="port-name">Unimed</div>
-            <div class="port-desc">Automação de captação de leads para planos empresariais. <strong>+180% em conversões</strong> e 12k leads/mês.</div>
+            <div class="port-desc">Automação de captação para planos empresariais. <strong>+180% em conversões</strong> e 12k leads/mês.</div>
             <div class="port-metrics">
               <div class="port-metric"><span class="pm-val">180%</span><span class="pm-lbl">↑ Conversões</span></div>
               <div class="port-metric"><span class="pm-val">12k</span><span class="pm-lbl">Leads/mês</span></div>
@@ -321,21 +340,17 @@
         </div>
       </div>
 
-      <!-- LOJAS RENNER -->
-      <div class="port-card p5 reveal" data-cat="landing">
+      <!-- RENNER -->
+      <div class="port-card reveal" data-cat="landing">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#cc0000,#8b0000)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:80%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:60%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#c8000a,#8b0000)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="Lojas Renner" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">Landing Page</span><span class="port-tag">Moda</span></div>
             <div class="port-name">Lojas Renner</div>
-            <div class="port-desc">Página de captação para cartão Renner com copy persuasivo. <strong>+390k leads</strong> em campanha de verão.</div>
+            <div class="port-desc">Captação para cartão Renner com copy persuasivo. <strong>+390k leads</strong> em campanha de verão.</div>
             <div class="port-metrics">
               <div class="port-metric"><span class="pm-val">390k</span><span class="pm-lbl">Leads</span></div>
               <div class="port-metric"><span class="pm-val">10.2%</span><span class="pm-lbl">Conversão</span></div>
@@ -345,20 +360,16 @@
       </div>
 
       <!-- GERDAU -->
-      <div class="port-card p6 reveal" data-cat="funil">
+      <div class="port-card reveal" data-cat="funil">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#1a3a6e,#0d2545)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:55%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:40%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#002060,#001040)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="Gerdau" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">Funil B2B</span><span class="port-tag">Indústria</span></div>
             <div class="port-name">Gerdau</div>
-            <div class="port-desc">Funil de geração de leads B2B para distribuidores de aço. <strong>Ciclo de vendas reduzido em 38%</strong>.</div>
+            <div class="port-desc">Funil B2B para distribuidores de aço. <strong>Ciclo de vendas -38%</strong> e 4x mais SQL/mês.</div>
             <div class="port-metrics">
               <div class="port-metric"><span class="pm-val">-38%</span><span class="pm-lbl">Ciclo Vendas</span></div>
               <div class="port-metric"><span class="pm-val">4x</span><span class="pm-lbl">SQL/mês</span></div>
@@ -368,20 +379,16 @@
       </div>
 
       <!-- BANRISUL -->
-      <div class="port-card p1 reveal" data-cat="crm">
+      <div class="port-card reveal" data-cat="crm">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#004b8d,#00316b)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:70%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:50%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#004b8d,#002d5c)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="Banrisul" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">CRM & Automação</span><span class="port-tag">Finanças</span></div>
             <div class="port-name">Banrisul</div>
-            <div class="port-desc">Integração CRM + automação de e-mail para abertura de contas digitais. <strong>+240% em ativações</strong>.</div>
+            <div class="port-desc">CRM + automação para abertura de contas digitais. <strong>+240% em ativações</strong>.</div>
             <div class="port-metrics">
               <div class="port-metric"><span class="pm-val">240%</span><span class="pm-lbl">↑ Ativações</span></div>
               <div class="port-metric"><span class="pm-val">R$4,10</span><span class="pm-lbl">CPL</span></div>
@@ -391,15 +398,11 @@
       </div>
 
       <!-- GRUPO RBS -->
-      <div class="port-card p3 reveal" data-cat="performance">
+      <div class="port-card reveal" data-cat="performance">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#1a1a2e,#16213e)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:65%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:55%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#1a1a2e,#0d0d1a)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,UklGRk4IAABXRUJQVlA4IEIIAABQLgCdASrhAOEAPnE4mEmkoyIhIZi4mJAOCWdu/HyZyOsscSackDo/wWeR5BYrltv/G+oTbIeYDzhvRx/ad81/r/qS9LN/eLUI3bfhOjp9Ke1mcj+zH6Dhh2sv7jvVIAPxn+lf5/wmtTi9A/zXHJUA/5v/Wf1R/tnt0f9f+P89H0P/5v8h8BH8q/rv/K69Xodft4F0O01TaqfFCzYdpqm1U+KFmw7TVNqp8ULNh2mqbVT4oWbDtNU18KyM+00vI1ReH/4vUPLDKa+cv4ZA6loG4aMOHedbfpa7X0b8oIO3sZA/A4p1JJVmYDgs8PZdjpN+Zi1Z8emzcRUn7tWZRFrTZ7WW/7jBIGkpSCzMjsd5zkuLYmh8L4OuAKcIkEnIjal97hR8yDWbUx6nZvJAnn1SV35AMPrU/Agq3/kWU3BA+vxzFbhqdGf9YSqGgaSkADJc4pUDYdpqm1U+KFmw7TVNqp8ULNh2mqbVT4oWbDtNU2qnxQs2HaaptUkAAP7/t/3/6S/dL90uAf/8y/nL+cuWwAAAAyoI/6qNNnc6sbkxLpnPsvB+PFFx8T8bDydOoMFG1oVDei52k/hDm+wPqbJ8MFIxNxvl/Rn0ldPjdzv9JdCyOs/Vu7xFA5Nt2593afPJoFfaLH04JA3/1ZfI9pLmLvMGK1uqzDmeqSz0nQu8N5tyf6vgppt18F/hEmtB7TW7HLWS6Ld7jMvgo1QTNGFkVi4L7dGQqFPxL1unesMhqwuXztUPWZwLBPQENQwvM4/qH7/GMWPGfvi+AINomspwu7WPnI98VXZv2CSd12PewdkbdlaPznbhsmIVWaej7dCJ0chf0UQ2TDs0K7oE6eLFpmWecy0sxuBNKx2VJw2E/qubtmu1f608xZlDej6eXCqcV4Uru2+8yn7zWoIfbXHxkQ5+uai/+K5YOx3PvMS9PZgiJBrNStw0F2cmter7nBBpLFdhFlKxsJIs384J6iijteCDNBqkjCzQtrJgePPipwQl4BL5WLlhLPbjtDpBqq+m/h5T2Gn6fArL13RykDEsc+xVK2NDHsobB1blwsBU989cdifCMnyIGdMjS2/SHR/UTnfOnv3BtPi7FKKOq721G60bbQBNMcG4AQcyq2/ZlBmypO6iIw1GC+3kvPkhwgT5iry5vWPn1qnv11F+AO3TvxNsLB0wX6rdO/of7KzAR9rPeS73orf5MFF3OTFjjLbsC4/D0m8ApSl4f57f4z3tt4sXaD2PX2PIvB9xm8uNFDIZxdzTTfhTv0UmzlPHpZRP7S1gE5k0d7sM2qIJS8fXyIeXRZrMu6H1JAG3tW3LpxClc6qHIjGve6fiwap7f7TYeVD8L0gozJZkZH9MNpldiR5mn8vdg/9ewTKbuTPaM+94zsZOioe1tEPPrADH+Oo/PSnjXWi8HdNrasheGyDfYkd9Fzg0HWAHhpgMZgoMhdnwJDSj1Fm7aUgHsFOLKPMxvZqjc60AoYJFDYMn6R2anm9NlaeiXg7VtQ1iQt3BhCFNWm2Le12K7QJaDC0gyf/Eu/EF0xKuYOwxKwUnwxYem/EHY9d3r10/ia/GogFZqAFCCAip6BJrVf/dWL3mutNh4cJF9jvipMGTNVVC08JuR97Atomihq3/sX6AIhLUHfZhjW/qvz2TQgXf1V3wWs22Pyfr/0VYeQtorF1NOvIqBuYXy+F8Ynr8mC2NnXfDk/htey9GdQmwTPrg5Kp9NPtHgq4X4CvORXOxKK0ADJMSkuux4uHMbxca157h86eETiqgK2CdWLtk59GiGymRSdAU8o/+rtYCvMwuooR52AonH78K+MH77je1XmYg9JacygxpK6IDa/DxK4n7jmof68AYBgoIT0RBZjJnshfE67yhCjKOKnTdxQxqC6izc+zGzGyXma544jiX/05m+wOd/iDjGMmDwdahj7DscS2yp8XZk71YctTeAtIWncjYLw3CcBf+jj+eNsVn1D1UNG8rX3+HnVf8KaoTZKqt0lzfLcke2YH1yoIC+v2auGSzy0YjzxHIGNnbcbYdspBvus90oSnbFoLn5TcfnLMPRfvt3DmdfowvcPXU/Ii7v1L8bjxwEOQJPu/YW01hZ5JU7E7gtpzOsRfL9Mo7Lb3z/spqpDcNFGTqfpsoRyoeZmfBbQbSlu4ZCUOYe/4rDEkORPZ8pZjapDHn37F+C9vhQ9Jbl/E1b+ISfatQTeX8wOktD/Z3SWRCd/KJsPJ/ZfIVBoFYcWHgux0QHeZKsmTViUAaFhkuXn0ePN3f/UF3+aC7a74vGL2bcqWWdfTpdtB+KywW1xnubrNxmY/Meky9l51Iwk4Rh1cPIe2Ytjn+WSP+dH9+4cYXJCcCEUELvki1wEmNfuxWeSoCvk6OyNkHAi+LttkUumFR6F+iyiLsyJiL+uVjj5cYbyjiK4VbLXD1j7UDrd90p24atJP5HaFl3uIiWoTJAbs8ip8hKfmoUtVJar1Vg2CxWLd582KwaNhUvr7RZjW1e23WtYn+ArpV4Wo2ynbveM9FRIHIMsxy+nkvob7JiivC1xRDqik0zneykfOq6iBlaiLrj09IdbUyAdDjPOiBVrkPgzghNGwpXAt7DA7cvd/eEGhsqckc4nokC/rwXGOKGrpv97LmO19flrO2wPBi9ZUc0thG84IAuv1r4CqgVJgB+7QQKLlYuvsiZGZxRYHOiTRYwGDGfq4vAr95fqDUFexV1d3ARz4WS2b31zMecTLD+CzkmGnk9Z1ZveiSpkfULcbwQDpwF4yfRXKW1EdfGEtZosQAtvvkXa91Ra7AKXd3g3C2xajp9iFUAAAAAAAAAA==" alt="Grupo RBS" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">Performance</span><span class="port-tag">Mídia</span></div>
@@ -414,20 +417,16 @@
       </div>
 
       <!-- HAVAN -->
-      <div class="port-card p5 reveal" data-cat="landing">
+      <div class="port-card reveal" data-cat="landing">
         <div class="port-inner">
-          <div class="port-bg" style="background:linear-gradient(135deg,#0066cc,#004499)"></div>
-          <div class="port-mock">
-            <div class="port-screen">
-              <div class="port-bar accent"></div>
-              <div class="port-bar" style="width:75%"></div>
-              <div class="port-line"></div><div class="port-line"></div><div class="port-line" style="width:45%"></div>
-            </div>
+          <div class="port-bg" style="background:linear-gradient(135deg,#0055aa,#003380)"></div>
+          <div class="port-logo-wrap">
+            <img src="data:image/webp;base64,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" alt="Havan" class="port-logo-img">
           </div>
           <div class="port-overlay">
             <div class="port-tags"><span class="port-tag">Landing Page</span><span class="port-tag">Varejo</span></div>
             <div class="port-name">Havan</div>
-            <div class="port-desc">Páginas de ofertas sazonais com alta conversão. <strong>+350% em vendas online</strong> na Black Friday.</div>
+            <div class="port-desc">Páginas de ofertas sazonais de alta conversão. <strong>+350% em vendas online</strong> na Black Friday.</div>
             <div class="port-metrics">
               <div class="port-metric"><span class="pm-val">350%</span><span class="pm-lbl">↑ Vendas</span></div>
               <div class="port-metric"><span class="pm-val">9.4%</span><span class="pm-lbl">Conv. Rate</span></div>
@@ -438,7 +437,6 @@
 
     </div><!-- /portfolio-grid -->
 
-    <!-- Logos parceiros -->
     <div class="parceiros reveal">
       <p class="parceiros-titulo">Empresas que confiam na LeadStorm</p>
       <div class="parceiros-logos">
